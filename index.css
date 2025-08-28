@@ -1,0 +1,93 @@
+.container{
+    width: 80%;
+    height: 500px;
+    margin: auto;
+    background:
+        linear-gradient(white, white) padding-box, 
+        linear-gradient(to right, gold, rgba(204, 199, 199, 0.452), red) border-box; 
+    padding: 0px;
+      border: 10px solid transparent;
+      border-radius: 12px; 
+}
+header{
+    
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h3{
+    margin: 30px;
+}
+
+a{
+text-decoration: none;
+color: black;
+padding: 10px;
+}
+main{
+    
+    height: 400px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    
+}
+section{
+    width: 100%;
+    height: 350px;
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.milieu{
+    margin: 30px;
+}
+.rouge{
+    width:40%;
+    height: 250px;
+   border: 10px solid red;
+   border-top-left-radius:100px;
+   border-bottom-left-radius:100px;
+   padding: 20px;
+}
+.noir{
+    width:50%;
+    height: 230px;
+   border: 8px solid black;
+   border-top-left-radius:100px;
+   border-bottom-left-radius:100px;
+   border-top-right-radius:  100px;
+}
+img{
+    object-fit: contain;
+    width: 100%;
+    height: 230px;
+    border-radius: 40%;
+}
+p{
+    color: cadetblue;
+}
+button{
+    width: 40%;
+    height: 50px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+.trait{
+    border: 1px solid red;
+    width: 30%;
+    position: relative;
+    bottom: 10px;
+
+}
+h1{
+    font-size:40px;
+
+}
+
+
